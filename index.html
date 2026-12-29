@@ -1,0 +1,2126 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 年度目標設定｜輕易豐盛學苑</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Noto Sans TC & Noto Serif TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#080604',
+            goldLight: '#F6D365',
+            goldMid: '#E3B954',
+            goldDark: '#C6922B',
+            cream: '#FCF6E8',
+            creamSoft: '#F5EBD6',
+            ink: '#2B1F12',
+            inkMuted: '#6E5A42'
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'system-ui', 'sans-serif'],
+            serif: ['"Noto Serif TC"', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* 全局黑金奢華星空背景 */
+    body {
+      background-color: #080604;
+      background-image:
+        radial-gradient(ellipse at 15% 10%, rgba(246, 211, 101, 0.16) 0%, transparent 45%),
+        radial-gradient(ellipse at 85% 15%, rgba(180, 120, 255, 0.12) 0%, transparent 40%),
+        radial-gradient(ellipse at 50% 95%, rgba(198, 146, 43, 0.18) 0%, transparent 50%),
+        radial-gradient(circle at 20% 45%, rgba(255, 255, 255, 0.08) 0.8px, transparent 1.5px),
+        radial-gradient(circle at 75% 60%, rgba(246, 211, 101, 0.15) 1px, transparent 2px);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 180px 180px, 240px 240px;
+      color: #FCF6E8;
+      font-family: 'Noto Sans TC', system-ui, sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background 0.35s ease, color 0.35s ease;
+    }
+
+    /* 新年紅金喜氣背景 */
+    body[data-theme="redgold"] {
+      background-color: #5B080A;
+      background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(255, 214, 102, 0.28) 0%, transparent 50%),
+        radial-gradient(ellipse at 15% 25%, rgba(220, 38, 38, 0.45) 0%, transparent 50%),
+        radial-gradient(ellipse at 85% 20%, rgba(185, 28, 28, 0.5) 0%, transparent 45%),
+        radial-gradient(ellipse at 50% 100%, rgba(245, 158, 11, 0.22) 0%, transparent 55%),
+        linear-gradient(180deg, #8B0D12 0%, #6D080B 45%, #4A0507 100%);
+      background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
+    }
+
+    body[data-theme="redgold"] header {
+      background-color: rgba(74, 5, 7, 0.88);
+      border-bottom-color: rgba(253, 224, 71, 0.32);
+    }
+
+    /* 金色漸層文字 */
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #FFF3B0 0%, #F6D365 38%, #C6922B 75%, #FCE694 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 2px 10px rgba(246, 211, 101, 0.28));
+    }
+
+    body[data-theme="redgold"] .text-gold-gradient {
+      background: linear-gradient(135deg, #FFFBE0 0%, #FDE047 38%, #F59E0B 78%, #FEF08A 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 2px 12px rgba(253, 224, 71, 0.4));
+    }
+
+    /* 金色按鈕 */
+    .btn-gold {
+      background: linear-gradient(135deg, #F6D365 0%, #D9A438 55%, #C6922B 100%);
+      color: #2B1F12;
+      box-shadow: 0 4px 18px rgba(246, 211, 101, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+      transition: all 0.2s ease;
+    }
+    .btn-gold:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 24px rgba(246, 211, 101, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    }
+    .btn-gold:active {
+      transform: translateY(0);
+    }
+
+    body[data-theme="redgold"] .btn-gold {
+      background: linear-gradient(135deg, #FEF08A 0%, #F59E0B 58%, #D97706 100%);
+      color: #450A0A;
+      box-shadow: 0 4px 20px rgba(245, 158, 11, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+    }
+
+    /* 米白卡片質感 */
+    .cream-card {
+      background: linear-gradient(165deg, #FFFBF2 0%, #FCF6E8 60%, #F6ECDA 100%);
+      color: #2B1F12;
+      box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        inset 0 0 0 1px rgba(198, 146, 43, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.25s ease;
+    }
+    body[data-theme="redgold"] .cream-card {
+      background: linear-gradient(165deg, #FFFDF5 0%, #FFF7DC 55%, #FDEFC4 100%);
+      color: #3F1010;
+      box-shadow:
+        0 12px 30px rgba(58, 4, 6, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95),
+        inset 0 0 0 1.5px rgba(217, 119, 6, 0.35);
+    }
+    .cream-card:focus-within {
+      box-shadow:
+        0 12px 32px rgba(0, 0, 0, 0.55),
+        0 0 0 2px rgba(246, 211, 101, 0.75),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+    .cream-card.skipped {
+      opacity: 0.48;
+      filter: grayscale(0.4);
+    }
+
+    /* 金色書籤絲帶 */
+    .ribbon-icon {
+      width: 20px;
+      height: 28px;
+      background: linear-gradient(180deg, #F6D365 0%, #D9A438 65%, #A67518 100%);
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+      box-shadow: 0 2px 6px rgba(166, 117, 24, 0.4);
+      flex-shrink: 0;
+    }
+    body[data-theme="redgold"] .ribbon-icon {
+    /* 主視覺裝飾切換（黑金蝴蝶 / 紅金祥雲燈籠，預設黑金只顯示蝴蝶） */
+    .decor-redgold { display: none; }
+    .decor-darkgold { display: block; }
+    body[data-theme="darkgold"] .decor-redgold { display: none !important; }
+    body[data-theme="darkgold"] .decor-darkgold { display: block !important; }
+    body[data-theme="redgold"] .decor-darkgold { display: none !important; }
+    body[data-theme="redgold"] .decor-redgold { display: block !important; }
+
+    body[data-theme="redgold"] #posterResultContainer {
+      background: linear-gradient(180deg, rgba(109, 8, 11, 0.95) 0%, rgba(69, 10, 10, 0.95) 100%);
+      border-color: rgba(253, 224, 71, 0.45);
+    }
+
+    /* 金色漸層文字 */
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #FFF3B0 0%, #F6D365 38%, #C6922B 75%, #FCE694 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 2px 10px rgba(246, 211, 101, 0.28));
+    }
+
+    /* 金色按鈕 */
+    .btn-gold {
+      background: linear-gradient(135deg, #F6D365 0%, #D9A438 55%, #C6922B 100%);
+      color: #2B1F12;
+      box-shadow: 0 4px 18px rgba(246, 211, 101, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+      transition: all 0.2s ease;
+    }
+    .btn-gold:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 24px rgba(246, 211, 101, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    }
+    .btn-gold:active {
+      transform: translateY(0);
+    }
+
+    /* 米白卡片質感 */
+    .cream-card {
+      background: linear-gradient(165deg, #FFFBF2 0%, #FCF6E8 60%, #F6ECDA 100%);
+      color: #2B1F12;
+      box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        inset 0 0 0 1px rgba(198, 146, 43, 0.25);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.25s ease;
+    }
+    .cream-card:focus-within {
+      box-shadow:
+        0 12px 32px rgba(0, 0, 0, 0.55),
+        0 0 0 2px rgba(246, 211, 101, 0.75),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+    .cream-card.skipped {
+      opacity: 0.48;
+      filter: grayscale(0.4);
+    }
+
+    /* 金色書籤絲帶 */
+    .ribbon-icon {
+      width: 20px;
+      height: 28px;
+      background: linear-gradient(180deg, #F6D365 0%, #D9A438 65%, #A67518 100%);
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+      box-shadow: 0 2px 6px rgba(166, 117, 24, 0.4);
+      flex-shrink: 0;
+    }
+
+    /* 九宮格虛線代表字框 */
+    .tian-zi-grid {
+      background-image:
+        linear-gradient(to right, rgba(198, 146, 43, 0.42) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(198, 146, 43, 0.42) 1px, transparent 1px);
+      background-size: 33.333% 33.333%;
+      border: 2px dashed rgba(198, 146, 43, 0.72);
+      background-color: rgba(255, 255, 255, 0.65);
+    }
+
+    /* 蝴蝶微光動畫 */
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(2deg); }
+    }
+    .butterfly-float {
+      animation: floatSoft 5s ease-in-out infinite;
+    }
+
+    /* 自訂捲軸 */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #120E09; }
+    ::-webkit-scrollbar-thumb { background: rgba(246, 211, 101, 0.35); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(246, 211, 101, 0.6); }
+
+    /* 淡入動畫 */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeInUp 0.28s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="antialiased pb-16">
+
+  <!-- 頂部浮動工具列 -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-[#080604]/85 border-b border-goldMid/20">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- 模式切換 -->
+      <div class="inline-flex rounded-full bg-white/5 p-1 border border-goldMid/25">
+        <button id="modeGridBtn" type="button" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all flex items-center gap-1.5">
+          <span>⊞</span><span>九宮格總覽</span>
+        </button>
+        <button id="modeGuideBtn" type="button" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all flex items-center gap-1.5">
+          <span>✦</span><span>步驟引導</span>
+        </button>
+      </div>
+
+      <!-- 填寫進度 -->
+      <div class="hidden md:flex items-center gap-3 text-xs text-cream/85">
+      <!-- 操作按鈕與配色切換 -->
+      <div class="flex flex-wrap items-center gap-2">
+        <!-- 海報配色切換膠囊 -->
+        <div class="inline-flex rounded-full bg-white/10 p-0.5 border border-goldMid/35" role="group" aria-label="海報配色">
+          <button id="themeDarkGoldBtn" type="button" class="px-2.5 py-1 rounded-full text-xs font-medium transition-all flex items-center gap-1 whitespace-nowrap">
+            <span>🌙</span><span>黑金</span>
+          </button>
+          <button id="themeRedGoldBtn" type="button" class="px-2.5 py-1 rounded-full text-xs font-medium transition-all flex items-center gap-1 whitespace-nowrap">
+            <span>🧧</span><span>新年紅金</span>
+          </button>
+        </div>
+
+        <button id="loadExampleBtn" type="button" class="px-3 py-1.5 rounded-full text-xs sm:text-sm border border-goldMid/35 text-goldLight/90 hover:bg-white/10 transition" title="載入範例目標">
+          載入範例
+        </button>
+        <button id="resetBtn" type="button" class="px-3 py-1.5 rounded-full text-xs sm:text-sm border border-white/20 text-cream/80 hover:bg-white/10 hover:text-white transition" title="清空所有內容">
+          清空重填
+        </button>
+        <button id="shareBtn" type="button" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm border border-goldMid/50 text-goldLight hover:bg-goldMid/15 transition flex items-center gap-1.5">
+          <span>🔗</span><span>分享連結</span>
+        </button>
+        <button id="topGenerateBtn" type="button" class="btn-gold px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold flex items-center gap-1.5">
+          <span>✨</span><span>確認生成</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 手機版進度條 -->
+    <div class="md:hidden px-4 pb-2.5 flex items-center justify-between gap-3 text-[11px] text-cream/80">
+      <span>代表字：<strong id="statusWordMobile" class="font-serif text-goldLight">尚未設定</strong></span>
+      <div class="flex items-center gap-2 flex-1 max-w-[180px]">
+        <div class="flex-1 h-1.5 bg-white/10 rounded-full overflow-hidden">
+          <div id="progressBarMobile" class="h-full bg-gradient-to-r from-goldLight to-goldDark transition-all duration-300" style="width: 0%"></div>
+        </div>
+        <span id="progressTextMobile" class="font-semibold text-goldLight tabular-nums">0 / 8</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- 提示訊息 Toast -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-[#1C150C]/95 border border-goldMid/60 text-goldLight text-sm shadow-2xl opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-2">
+    <span id="toastIcon">✦</span>
+    <span id="toastMsg">已自動儲存</span>
+  </div>
+
+  <!-- 主容器 -->
+  <main class="max-w-5xl mx-auto px-4 pt-6 sm:pt-10">
+
+    <!-- 分享檢視提示橫幅（若從 #data= 載入時顯示） -->
+    <div id="sharedBanner" class="hidden mb-6 p-4 rounded-2xl bg-goldMid/15 border border-goldMid/45 flex flex-wrap items-center justify-between gap-3 animate-fade-in">
+      <div class="text-sm text-cream">
+        <span class="text-goldLight font-bold">✦ 正在檢視分享的 2027 年度目標海報</span>
+        <span class="text-cream/75 ml-1">你可以直接修改成自己的版本，系統會自動保存在你的裝置。</span>
+      </div>
+      <button id="dismissSharedBanner" type="button" class="text-xs px-3 py-1 rounded-full bg-goldMid/25 hover:bg-goldMid/40 text-goldLight transition">
+        開始編輯我的版本
+      </button>
+    </div>
+
+    <!-- 頂部主視覺（兩模式共用） -->
+    <section class="relative mb-8 sm:mb-10 pt-2 pb-4 px-2 overflow-visible">
+      <!-- 背景金色流光弧線 SVG -->
+      <svg class="pointer-events-none absolute -top-10 -left-10 w-[120%] h-48 opacity-40" viewBox="0 0 1000 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="swooshGrad" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#F6D365" stop-opacity="0" />
+            <stop offset="30%" stop-color="#F6D365" stop-opacity="0.8" />
+            <stop offset="70%" stop-color="#C6922B" stop-opacity="0.9" />
+            <stop offset="100%" stop-color="#FFF3B0" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+        <path d="M-20 175 C260 60, 560 215, 1020 55" stroke="url(#swooshGrad)" stroke-width="2.5" />
+        <path d="M40 198 C360 110, 680 185, 980 85" stroke="url(#swooshGrad)" stroke-width="1.2" opacity="0.65" />
+      </svg>
+
+      <div class="relative flex flex-col-reverse sm:flex-row items-center justify-between gap-4 sm:gap-6">
+        <!-- 左側標題與夢想家輸入 -->
+        <div class="text-center sm:text-left flex-1">
+          <div class="flex flex-wrap items-baseline justify-center sm:justify-start gap-x-4 gap-y-1">
+            <h1 class="font-serif text-6xl sm:text-7xl md:text-8xl font-black tracking-tight text-gold-gradient leading-none">
+              2027
+            </h1>
+            <div class="text-left">
+              <div class="font-serif text-2xl sm:text-4xl font-bold text-gold-gradient tracking-[0.14em] leading-tight">
+                設立目標
+              </div>
+              <div class="mt-2 flex items-center justify-center sm:justify-start gap-2">
+                <label for="dreamerNameInput" class="text-sm sm:text-base font-medium text-cream/90 whitespace-nowrap">
+                  夢想家：
+                </label>
+                <input
+                  id="dreamerNameInput"
+                  type="text"
+                  maxlength="20"
+                  placeholder="請輸入你的名字"
+                  class="w-36 sm:w-44 bg-cream text-ink font-bold text-sm sm:text-base px-3 py-1.5 rounded-xl border border-goldMid/50 focus:outline-none focus:ring-2 focus:ring-goldLight/80 shadow-inner placeholder:text-inkMuted/50"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 flex items-center justify-center sm:justify-start gap-3">
+            <span class="h-[1px] w-8 sm:w-12 bg-gradient-to-r from-transparent to-goldLight/80"></span>
+            <span class="text-xs sm:text-sm font-bold tracking-[0.26em] text-goldLight">
+              ✦ 瞬間啟動・天賦財富力 ✦
+            </span>
+            <span class="h-[1px] w-8 sm:w-12 bg-gradient-to-l from-transparent to-goldLight/80"></span>
+          </div>
+        </div>
+
+        <!-- 右側幻彩發光蝴蝶 SVG（黑金星空款） -->
+        <div class="decor-darkgold relative w-28 h-24 sm:w-36 sm:h-32 shrink-0 butterfly-float select-none" aria-hidden="true">
+          <div class="absolute inset-0 bg-gradient-to-tr from-cyan-400/20 via-fuchsia-400/25 to-amber-300/25 rounded-full blur-2xl"></div>
+          <svg viewBox="0 0 200 170" class="relative w-full h-full drop-shadow-[0_0_16px_rgba(246,211,101,0.45)]">
+            <defs>
+              <linearGradient id="wingTopL" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#38BDF8" />
+                <stop offset="45%" stop-color="#A855F7" />
+                <stop offset="100%" stop-color="#F6D365" />
+              </linearGradient>
+              <linearGradient id="wingTopR" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#34D399" />
+                <stop offset="45%" stop-color="#EC4899" />
+                <stop offset="100%" stop-color="#FDE047" />
+              </linearGradient>
+              <linearGradient id="wingBotL" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#60A5FA" />
+                <stop offset="60%" stop-color="#C084FC" />
+                <stop offset="100%" stop-color="#FBBF24" />
+              </linearGradient>
+              <linearGradient id="wingBotR" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#2DD4BF" />
+                <stop offset="55%" stop-color="#F472B6" />
+                <stop offset="100%" stop-color="#F59E0B" />
+              </linearGradient>
+            </defs>
+            <!-- 左上翼（結晶切面感） -->
+            <path d="M98 85 C72 30, 22 10, 12 42 C6 62, 34 86, 98 88 Z" fill="url(#wingTopL)" opacity="0.92" stroke="#FFF3B0" stroke-width="1.2" />
+            <path d="M98 85 L36 32 L58 68 Z" fill="#FFFFFF" opacity="0.22" />
+            <!-- 右上翼 -->
+            <path d="M102 85 C128 30, 178 10, 188 42 C194 62, 166 86, 102 88 Z" fill="url(#wingTopR)" opacity="0.92" stroke="#FFF3B0" stroke-width="1.2" />
+            <path d="M102 85 L164 32 L142 68 Z" fill="#FFFFFF" opacity="0.22" />
+            <!-- 左下翼 -->
+            <path d="M97 90 C60 95, 28 118, 42 142 C56 164, 88 138, 98 98 Z" fill="url(#wingBotL)" opacity="0.88" stroke="#FFF3B0" stroke-width="1" />
+            <!-- 右下翼 -->
+            <path d="M103 90 C140 95, 172 118, 158 142 C144 164, 112 138, 102 98 Z" fill="url(#wingBotR)" opacity="0.88" stroke="#FFF3B0" stroke-width="1" />
+            <!-- 身體與觸角 -->
+            <path d="M98 62 C92 48, 86 44, 82 46" stroke="#F6D365" stroke-width="1.6" fill="none" stroke-linecap="round" />
+            <path d="M102 62 C108 48, 114 44, 118 46" stroke="#F6D365" stroke-width="1.6" fill="none" stroke-linecap="round" />
+            <ellipse cx="100" cy="88" rx="4" ry="22" fill="#FFF3B0" />
+            <!-- 星芒 -->
+            <circle cx="28" cy="24" r="2.2" fill="#FFF3B0" />
+            <circle cx="176" cy="26" r="2" fill="#FFF3B0" />
+            <circle cx="168" cy="118" r="1.8" fill="#FDE047" />
+            <circle cx="34" cy="114" r="1.8" fill="#FDE047" />
+          </svg>
+        </div>
+
+        <!-- 右側喜氣金紅燈籠與祥雲 SVG（新年紅金款） -->
+        <div class="decor-redgold relative w-28 h-24 sm:w-36 sm:h-32 shrink-0 butterfly-float select-none" aria-hidden="true">
+          <div class="absolute inset-0 bg-gradient-to-tr from-amber-300/35 via-red-500/25 to-yellow-200/35 rounded-full blur-2xl"></div>
+          <svg viewBox="0 0 200 170" class="relative w-full h-full drop-shadow-[0_0_18px_rgba(253,224,71,0.5)]">
+            <defs>
+              <linearGradient id="lanternBody" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#EF4444" />
+                <stop offset="55%" stop-color="#B91C1C" />
+                <stop offset="100%" stop-color="#7F1D1D" />
+              </linearGradient>
+              <linearGradient id="goldCap" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FEF08A" />
+                <stop offset="50%" stop-color="#F59E0B" />
+                <stop offset="100%" stop-color="#FEF08A" />
+              </linearGradient>
+            </defs>
+            <!-- 放射煙火星芒 -->
+            <circle cx="34" cy="36" r="3" fill="#FEF08A" />
+            <circle cx="168" cy="32" r="3.5" fill="#FDE047" />
+            <circle cx="158" cy="116" r="2.5" fill="#FEF08A" />
+            <path d="M36 22 L38 30 L46 32 L38 34 L36 42 L34 34 L26 32 L34 30 Z" fill="#FDE047" opacity="0.9" />
+            <path d="M168 48 L170 54 L176 56 L170 58 L168 64 L166 58 L160 56 L166 54 Z" fill="#FEF08A" opacity="0.9" />
+            <!-- 燈籠掛繩與金蓋 -->
+            <line x1="100" y1="8" x2="100" y2="28" stroke="#FDE047" stroke-width="3" />
+            <rect x="78" y="26" width="44" height="9" rx="3" fill="url(#goldCap)" />
+            <!-- 燈籠主體 -->
+            <ellipse cx="100" cy="78" rx="48" ry="42" fill="url(#lanternBody)" stroke="#FDE047" stroke-width="2" />
+            <ellipse cx="100" cy="78" rx="28" ry="41" fill="none" stroke="#FDE047" stroke-width="1.2" opacity="0.65" />
+            <text x="100" y="90" text-anchor="middle" fill="#FEF08A" font-size="34" font-family="Noto Serif TC, serif" font-weight="900">福</text>
+            <!-- 下蓋與流蘇 -->
+            <rect x="80" y="118" width="40" height="8" rx="3" fill="url(#goldCap)" />
+            <line x1="100" y1="126" x2="100" y2="152" stroke="#FDE047" stroke-width="3" stroke-linecap="round" />
+            <line x1="92" y1="126" x2="88" y2="148" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" />
+            <line x1="108" y1="126" x2="112" y2="148" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" />
+            <!-- 金色祥雲 -->
+            <path d="M22 128 C22 118, 36 116, 40 124 C46 112, 66 114, 68 126 C78 126, 80 138, 68 138 L28 138 C18 138, 18 128, 22 128 Z" fill="#FDE047" opacity="0.88" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 模式 A：九宮格總覽模式 ===================== -->
+    <section id="gridModeView" class="animate-fade-in">
+      <!-- 3×3 九宮格 -->
+      <div id="nineGridContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        <!-- 由 JS 動態渲染 9 張卡片 -->
+      </div>
+
+      <!-- 底部橫幅卡片：我可以先啟動的第一步 -->
+      <div class="mt-5 cream-card rounded-2xl p-5 sm:p-6">
+        <div class="flex items-start gap-3">
+          <div class="ribbon-icon mt-0.5"></div>
+          <div class="flex-1 min-w-0">
+            <label for="firstStepInput" class="block font-serif text-lg sm:text-xl font-bold text-ink tracking-wide mb-2">
+              我可以先啟動的第一步：
+            </label>
+            <textarea
+              id="firstStepInput"
+              rows="2"
+              maxlength="120"
+              placeholder="例如：今天晚上花 15 分鐘，寫下明年最想完成的第一筆存款或學習計畫..."
+              class="w-full bg-transparent border-b-2 border-ink/25 focus:border-goldDark focus:outline-none text-ink text-base leading-relaxed py-1.5 resize-none placeholder:text-inkMuted/55"
+            ></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- 醒目主按鈕：確認生成年度目標圖 -->
+      <div class="mt-8 flex flex-col items-center justify-center gap-3">
+        <button id="confirmGenerateBtn" type="button" class="btn-gold w-full sm:w-auto px-10 py-4 rounded-full text-base sm:text-lg font-black tracking-wider flex items-center justify-center gap-2.5 shadow-2xl">
+          <span>✨</span>
+          <span>確認生成年度目標圖</span>
+          <span class="text-sm opacity-80">↓</span>
+        </button>
+        <p class="text-xs text-cream/65 text-center">
+          點擊後會立即繪製高解析度 1080×1920 海報，並自動捲動至最下方預覽與下載
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== 模式 B：步驟引導模式 ===================== -->
+    <section id="guideModeView" class="hidden animate-fade-in">
+      <div class="max-w-xl mx-auto">
+        <!-- 步驟圓點指示 -->
+        <div class="flex items-center justify-between mb-4 px-1">
+          <span id="guideStepCounter" class="text-xs font-semibold tracking-wider text-goldLight">步驟 1 / 10</span>
+          <div id="guideDots" class="flex items-center gap-1.5"></div>
+        </div>
+
+        <!-- 引導卡片容器 -->
+        <div id="guideCardSlot" class="cream-card rounded-3xl p-6 sm:p-8 min-h-[340px] flex flex-col justify-between shadow-2xl">
+          <!-- JS 動態渲染當前步驟 -->
+        </div>
+
+        <!-- 步驟切換按鈕列 -->
+        <div class="mt-5 flex items-center justify-between gap-3">
+          <button id="guidePrevBtn" type="button" class="px-5 py-2.5 rounded-full border border-white/25 text-cream hover:bg-white/10 transition text-sm font-medium">
+            ← 上一步
+          </button>
+          <button id="guideNextBtn" type="button" class="btn-gold px-6 py-2.5 rounded-full text-sm font-bold">
+            下一步 →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 頁面最下方：成品海報預覽與下載區 ===================== -->
+    <section id="posterResultSection" class="mt-12 sm:mt-16 scroll-mt-24 hidden animate-fade-in">
+      <div id="posterResultContainer" class="rounded-3xl border border-goldMid/45 bg-gradient-to-b from-[#1A140C]/95 to-[#0D0A06]/95 p-5 sm:p-8 shadow-[0_20px_60px_rgba(0,0,0,0.65)] transition-colors duration-300">
+        <!-- 標題與狀態提示 -->
+        <div class="text-center mb-5">
+          <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-goldMid/15 border border-goldMid/40 text-goldLight text-xs font-semibold tracking-widest mb-3">
+            <span>✦</span><span>生成完成・成品預覽</span><span>✦</span>
+          </div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-gold-gradient">
+            我的 2027 年度目標海報
+          </h2>
+          <p class="mt-1.5 text-xs sm:text-sm text-cream/70">
+            請確認下方海報內容無誤，再點擊下載或長按圖片儲存至相簿。
+          </p>
+        </div>
+
+        <!-- 若文字有修改但尚未重新生成，顯示醒目更新提示 -->
+        <div id="staleBanner" class="hidden mb-5 max-w-md mx-auto p-3 rounded-2xl bg-amber-500/15 border border-amber-400/50 text-amber-200 text-xs sm:text-sm flex flex-wrap items-center justify-between gap-2">
+          <span>⚠ 你剛剛修改了內容，圖片尚未同步更新</span>
+          <button id="refreshPosterBtn" type="button" class="px-3 py-1 rounded-full bg-amber-400 text-ink font-bold text-xs hover:bg-amber-300 transition">
+            重新生成更新
+          </button>
+        </div>
+
+        <!-- 上方快速操作按鈕 -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5 mb-6">
+          <a id="resultDownloadLinkTop" download="2027_年度目標.png" class="btn-gold px-5 py-2.5 rounded-full text-sm font-bold inline-flex items-center gap-1.5 cursor-pointer">
+            <span>⬇</span><span>下載高解析 PNG 圖檔</span>
+          </a>
+          <button id="resultShareBtnTop" type="button" class="px-4 py-2.5 rounded-full border border-goldMid/50 text-goldLight text-sm font-medium hover:bg-goldMid/15 transition inline-flex items-center gap-1.5">
+            <span>🔗</span><span>複製分享連結</span>
+          </button>
+          <button id="backToEditBtnTop" type="button" class="px-4 py-2.5 rounded-full border border-white/20 text-cream/85 text-sm hover:bg-white/10 transition inline-flex items-center gap-1.5">
+            <span>↑</span><span>返回修改文字</span>
+          </button>
+        </div>
+
+        <!-- 成品圖片顯示區 -->
+        <div class="flex flex-col items-center">
+          <div class="relative rounded-2xl p-2 bg-gradient-to-b from-goldLight/40 via-goldDark/20 to-goldLight/40 shadow-2xl">
+            <img
+              id="resultPosterImg"
+              alt="2027 年度目標海報成品預覽"
+              class="w-full max-w-[360px] sm:max-w-[420px] rounded-xl block shadow-inner"
+            />
+          </div>
+          <p class="mt-3.5 text-xs text-cream/65 text-center leading-relaxed">
+            📱 手機用戶提示：可<strong class="text-goldLight">長按上方海報圖片</strong>直接儲存至相簿，或點擊按鈕下載 1080×1920 高畫質 PNG。
+          </p>
+        </div>
+
+        <!-- 下方操作按鈕 -->
+        <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-center gap-3">
+          <a id="resultDownloadLinkBottom" download="2027_年度目標.png" class="btn-gold px-6 py-3 rounded-full text-sm sm:text-base font-bold inline-flex items-center gap-2 cursor-pointer">
+            <span>⬇</span><span>下載高解析 PNG 圖檔</span>
+          </a>
+          <button id="resultShareBtnBottom" type="button" class="px-5 py-3 rounded-full border border-goldMid/50 text-goldLight text-sm font-medium hover:bg-goldMid/15 transition inline-flex items-center gap-1.5">
+            <span>🔗</span><span>複製分享連結</span>
+          </button>
+          <button id="backToEditBtnBottom" type="button" class="px-5 py-3 rounded-full border border-white/20 text-cream/85 text-sm hover:bg-white/10 transition inline-flex items-center gap-1.5">
+            <span>↑</span><span>返回修改文字</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 頁尾品牌字樣 -->
+    <footer class="mt-12 sm:mt-14 text-center">
+      <div class="flex items-center justify-center gap-4 max-w-md mx-auto">
+        <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-goldLight/80"></span>
+        <div class="px-2">
+          <div class="font-serif text-lg sm:text-xl font-bold tracking-[0.22em] text-gold-gradient">
+            輕易豐盛學苑
+          </div>
+          <div class="text-[10px] sm:text-xs tracking-[0.28em] text-cream/70 mt-0.5">
+            EASY RICH ACADEMY
+          </div>
+        </div>
+        <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-goldLight/80"></span>
+      </div>
+      <p class="mt-4 text-xs text-cream/40">
+        所有資料皆自動儲存在您的裝置本機，安心規劃屬於您的 2027 豐盛藍圖。
+      </p>
+    </footer>
+  </main>
+
+  <!-- 圖片預覽與下載 Modal -->
+  <div id="exportModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="bg-[#14100B] border border-goldMid/40 rounded-3xl max-w-md w-full max-h-[92vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="px-5 py-3.5 border-b border-white/10 flex items-center justify-between">
+        <h2 class="font-serif text-base font-bold text-goldLight">✦ 你的 2027 年度目標海報</h2>
+        <button id="closeExportModal" type="button" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-cream flex items-center justify-center transition">✕</button>
+      </div>
+      <div class="p-4 overflow-y-auto flex-1 flex flex-col items-center">
+        <img id="exportPreviewImg" alt="2027 年度目標海報預覽" class="w-full max-w-[300px] rounded-xl shadow-2xl border border-goldMid/30" />
+        <p class="mt-3 text-xs text-cream/70 text-center leading-relaxed">
+          手機用戶可<strong class="text-goldLight">長按上方圖片</strong>直接儲存至相簿，或點擊下方按鈕下載高畫質 PNG。
+        </p>
+      </div>
+      <div class="px-5 py-3.5 border-t border-white/10 flex items-center gap-3">
+        <button id="closeExportModalBtn" type="button" class="flex-1 py-2.5 rounded-full border border-white/20 text-cream text-sm hover:bg-white/10 transition">
+          返回編輯
+        </button>
+        <a id="modalDownloadLink" download="2027_年度目標.png" class="flex-1 btn-gold py-2.5 rounded-full text-sm font-bold text-center cursor-pointer">
+          儲存 PNG
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 重設確認 Modal（不使用原生 confirm()） -->
+  <div id="resetModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4">
+    <div class="bg-[#18130C] border border-goldMid/40 rounded-3xl max-w-sm w-full p-6 text-center shadow-2xl">
+      <div class="text-3xl mb-2">✦</div>
+      <h3 class="font-serif text-lg font-bold text-goldLight">確定要清空所有內容嗎？</h3>
+      <p class="text-sm text-cream/75 mt-2">
+        這會清除您目前輸入的夢想家姓名、年度代表字、8 大類群目標與第一步，且無法復原。
+      </p>
+      <div class="mt-6 flex items-center gap-3">
+        <button id="cancelResetBtn" type="button" class="flex-1 py-2.5 rounded-full border border-white/20 text-cream text-sm hover:bg-white/10 transition">
+          取消
+        </button>
+        <button id="confirmResetBtn" type="button" class="flex-1 py-2.5 rounded-full bg-red-500/90 hover:bg-red-500 text-white text-sm font-bold transition">
+          確定清空
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 隱藏的 Canvas（用來繪製 1080×1920 高解析度 PNG） -->
+  <canvas id="posterCanvas" width="1080" height="1920" class="hidden"></canvas>
+
+  <script>
+    /*************************************************************************
+     * 1. 資料結構與預設常數
+     *************************************************************************/
+    const STORAGE_KEY = 'rich_academy_2027_goals_v1';
+
+    // 8 個目標類群（順序與參考圖 3×3 排列完全一致，index 4 為中央年度代表字）
+    const CATEGORY_DEFS = [
+      { id: 'finance', title: '投資理財', placeholder: '例：每月定期定額存下 X 元、建立被動收入' },
+      { id: 'career', title: '工作事業', placeholder: '例：完成一個重要專案或副業里程碑' },
+      { id: 'social', title: '人際交往', placeholder: '例：每季約 2 位良師益友交流學習' },
+      { id: 'learning', title: '學習探索', placeholder: '例：讀完 12 本書或考取一項專業證照' },
+      // index 4 (中央) 為年度代表字
+      { id: 'family', title: '陪伴家人', placeholder: '例：安排 2 次家族小旅行、每週聚餐一次' },
+      { id: 'growth', title: '身心成長', placeholder: '例：養成每日書寫感恩日記 5 分鐘的習慣' },
+      { id: 'hobby', title: '休閒嗜好', placeholder: '例：重拾繪畫、露營或每週享受無手機午後' },
+      { id: 'health', title: '個人健康', placeholder: '例：每週運動 3 次、每天 11 點半前入睡' }
+    ];
+
+    // 靈感推薦字
+    const INSPIRED_WORDS = ['穩', '創', '綻', '豐', '勇', '悅', '恆', '躍', '靜', '聚'];
+
+    // 建立空白預設狀態
+    function createDefaultState() {
+      const goals = {};
+      CATEGORY_DEFS.forEach(cat => {
+        goals[cat.id] = {
+          enabled: true,
+          items: [''] // 預設 1 個輸入框，上限 2 個
+        };
+      });
+      return {
+        theme: 'darkgold', // 'darkgold' (黑金星空預設) | 'redgold' (新年紅金)
+        dreamerName: '',
+        wordOfYear: '',
+        goals,
+        firstStep: ''
+      };
+    }
+
+    // 載入示範範例資料
+    function createExampleState() {
+      return {
+        theme: state.theme || 'darkgold',
+        dreamerName: '夢想實踐家',
+        wordOfYear: '豐',
+        goals: {
+          finance: { enabled: true, items: ['每月定期定額投資 15,000 元', '建立 6 個月緊急預備金'] },
+          career: { enabled: true, items: ['完成個人品牌網站並上線'] },
+          social: { enabled: true, items: ['每季約 2 位良師益友交流學習'] },
+          learning: { enabled: true, items: ['讀完 12 本理財與成長書籍'] },
+          family: { enabled: true, items: ['安排 2 次家族小旅行'] },
+          growth: { enabled: true, items: ['每日書寫 3 件感恩小事'] },
+          hobby: { enabled: true, items: ['每週保留半天無手機的創作時間'] },
+          health: { enabled: true, items: ['每週運動 3 次、23:30 前入睡'] }
+        },
+        firstStep: '今晚花 15 分鐘盤點帳戶，設定好下個月的第一筆自動轉帳投資。'
+      };
+    }
+
+    let state = createDefaultState();
+    let currentMode = 'grid'; // 'grid' | 'guide'
+    let guideStepIndex = 0; // 0: 姓名+代表字, 1..8: 各類群, 9: 第一步
+    let saveTimer = null;
+    let hasGeneratedPoster = false; // 是否已生成過下方成品海報
+    let isPosterDirty = false;      // 生成後是否又修改了文字
+
+    /*************************************************************************
+     * 2. Toast 訊息與工具函式
+     *************************************************************************/
+    function showToast(msg, icon = '✦') {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      document.getElementById('toastIcon').textContent = icon;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => {
+        toast.classList.add('opacity-0', 'pointer-events-none');
+        toast.classList.remove('opacity-100');
+      }, 2400);
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // 儲存至 localStorage（debounce）
+    function saveState() {
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(() => {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          console.warn('localStorage save failed:', err);
+        }
+      }, 150);
+      if (hasGeneratedPoster && !isPosterDirty) {
+        isPosterDirty = true;
+        const staleBanner = document.getElementById('staleBanner');
+        if (staleBanner) staleBanner.classList.remove('hidden');
+      }
+      updateProgressUI();
+    }
+
+    // 讀取 localStorage 或 URL #data=
+    function loadInitialState() {
+      const hash = window.location.hash || '';
+      if (hash.startsWith('#data=')) {
+        try {
+          const encoded = hash.slice(6);
+          const jsonStr = decodeURIComponent(escape(atob(encoded)));
+          const parsed = JSON.parse(jsonStr);
+          state = mergeWithDefault(parsed);
+          document.getElementById('sharedBanner').classList.remove('hidden');
+          return;
+        } catch (e) {
+          console.warn('Invalid share hash data:', e);
+        }
+      }
+
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          state = mergeWithDefault(JSON.parse(raw));
+        }
+      } catch (e) {
+        console.warn('localStorage load failed:', e);
+      }
+    }
+
+    function mergeWithDefault(input) {
+      const base = createDefaultState();
+      if (!input || typeof input !== 'object') return base;
+      base.theme = input.theme === 'redgold' ? 'redgold' : 'darkgold';
+      base.dreamerName = typeof input.dreamerName === 'string' ? input.dreamerName.slice(0, 20) : '';
+      base.wordOfYear = typeof input.wordOfYear === 'string' ? Array.from(input.wordOfYear.trim())[0] || '' : '';
+      base.firstStep = typeof input.firstStep === 'string' ? input.firstStep.slice(0, 120) : '';
+      if (input.goals && typeof input.goals === 'object') {
+        CATEGORY_DEFS.forEach(cat => {
+          const g = input.goals[cat.id];
+          if (g && typeof g === 'object') {
+            const items = Array.isArray(g.items)
+              ? g.items.slice(0, 2).map(x => String(x || '').slice(0, 80))
+              : [''];
+            base.goals[cat.id] = {
+              enabled: g.enabled !== false,
+              items: items.length > 0 ? items : ['']
+            };
+          }
+        });
+      }
+      return base;
+    }
+
+    /*************************************************************************
+     * 3. 進度條與狀態更新
+     *************************************************************************/
+    function getCompletedCount() {
+      let done = 0;
+      CATEGORY_DEFS.forEach(cat => {
+        const g = state.goals[cat.id];
+        if (g.enabled && g.items.some(t => t.trim().length > 0)) {
+          done++;
+        }
+      });
+      return done;
+    }
+
+    function updateProgressUI() {
+      const done = getCompletedCount();
+      const pct = Math.round((done / 8) * 100);
+      const word = state.wordOfYear || '';
+
+      const statusWordBadge = document.getElementById('statusWordBadge');
+      const progressBarFill = document.getElementById('progressBarFill');
+      const progressText = document.getElementById('progressText');
+      if (statusWordBadge) statusWordBadge.textContent = word || '-';
+      if (progressBarFill) progressBarFill.style.width = `${pct}%`;
+      if (progressText) progressText.textContent = `${done} / 8`;
+
+      const statusWordMobile = document.getElementById('statusWordMobile');
+      const progressBarMobile = document.getElementById('progressBarMobile');
+      const progressTextMobile = document.getElementById('progressTextMobile');
+      if (statusWordMobile) statusWordMobile.textContent = word || '尚未設定';
+      if (progressBarMobile) progressBarMobile.style.width = `${pct}%`;
+      if (progressTextMobile) progressTextMobile.textContent = `${done} / 8`;
+    }
+
+    /*************************************************************************
+     * 4. 渲染九宮格總覽模式
+     *************************************************************************/
+    function renderNineGrid() {
+      const container = document.getElementById('nineGridContainer');
+      const cardsHtml = [];
+
+      // 依序塞入前 4 個類群、中央代表字、後 4 個類群
+      for (let i = 0; i < 9; i++) {
+        if (i === 4) {
+          cardsHtml.push(renderCenterWordCard());
+        } else {
+          const catIndex = i < 4 ? i : i - 1;
+          cardsHtml.push(renderCategoryCard(CATEGORY_DEFS[catIndex]));
+        }
+      }
+
+      container.innerHTML = cardsHtml.join('');
+      bindNineGridEvents();
+    }
+
+    function renderCenterWordCard() {
+      const chips = INSPIRED_WORDS.map(w => `
+        <button
+          type="button"
+          data-pick-word="${w}"
+          class="w-7 h-7 rounded-lg text-sm font-serif font-bold transition ${
+            state.wordOfYear === w
+              ? 'bg-goldDark text-white shadow-sm'
+              : 'bg-white/75 text-ink hover:bg-goldLight/40 border border-goldMid/30'
+          }"
+        >${w}</button>
+      `).join('');
+
+      return `
+        <div class="cream-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-h-[250px] border-2 border-goldMid/45 order-first lg:order-none">
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <div class="flex items-center gap-2">
+              <div class="ribbon-icon"></div>
+              <h2 class="font-serif text-lg font-bold text-ink tracking-wide">年度代表字</h2>
+            </div>
+            <span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-goldMid/20 text-inkMuted">限 1 字</span>
+          </div>
+
+          <div class="flex flex-col items-center justify-center flex-1">
+            <div class="tian-zi-grid relative w-28 h-28 sm:w-32 sm:h-32 rounded-lg flex items-center justify-center shadow-inner">
+              <input
+                id="wordOfYearInput"
+                type="text"
+                maxlength="2"
+                value="${escapeHtml(state.wordOfYear)}"
+                placeholder="豐"
+                aria-label="年度代表字"
+                class="w-full h-full bg-transparent text-center font-serif text-6xl sm:text-7xl font-black text-ink placeholder:text-inkMuted/20 focus:outline-none caret-goldDark"
+              />
+            </div>
+
+            <div class="mt-3 w-full">
+              <div class="text-[11px] text-inkMuted text-center mb-1.5">靈感推薦字（點選即可套用）</div>
+              <div class="flex flex-wrap items-center justify-center gap-1.5">
+                ${chips}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCategoryCard(cat) {
+      const g = state.goals[cat.id];
+      const isSkipped = !g.enabled;
+      const itemsHtml = g.items.map((val, idx) => `
+        <div class="relative group">
+          <div class="flex items-start gap-1.5">
+            <span class="mt-2 w-4 h-4 rounded-full bg-goldMid/25 text-ink text-[10px] font-bold flex items-center justify-center shrink-0">${idx + 1}</span>
+            <textarea
+              data-cat="${cat.id}"
+              data-idx="${idx}"
+              rows="2"
+              maxlength="80"
+              ${isSkipped ? 'disabled' : ''}
+              placeholder="${escapeHtml(idx === 0 ? cat.placeholder : '寫下第 2 個進階或延伸目標...')}"
+              class="w-full bg-white/65 border border-goldMid/25 rounded-xl px-2.5 py-1.5 text-sm text-ink leading-snug resize-none focus:outline-none focus:border-goldDark focus:bg-white transition placeholder:text-inkMuted/50"
+            >${escapeHtml(val)}</textarea>
+            ${idx === 1 ? `
+              <button
+                type="button"
+                data-remove-goal="${cat.id}"
+                class="mt-1.5 w-6 h-6 rounded-full text-inkMuted hover:bg-red-100 hover:text-red-600 flex items-center justify-center text-xs shrink-0 transition"
+                title="移除第 2 個目標"
+              >✕</button>
+            ` : ''}
+          </div>
+        </div>
+      `).join('');
+
+      const canAddSecond = g.enabled && g.items.length < 2;
+
+      return `
+        <div class="cream-card rounded-2xl p-4 sm:p-5 flex flex-col justify-between min-h-[250px] ${isSkipped ? 'skipped' : ''}">
+          <div>
+            <!-- 標題列 -->
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div class="flex items-center gap-2 min-w-0">
+                <div class="ribbon-icon"></div>
+                <h2 class="font-serif text-lg font-bold text-ink tracking-wide truncate">${escapeHtml(cat.title)}</h2>
+              </div>
+              <button
+                type="button"
+                data-toggle-cat="${cat.id}"
+                class="text-[11px] font-medium px-2.5 py-1 rounded-full border transition shrink-0 ${
+                  isSkipped
+                    ? 'bg-ink text-cream border-ink hover:bg-inkMuted'
+                    : 'bg-white/70 text-inkMuted border-ink/15 hover:border-goldDark hover:text-ink'
+                }"
+              >
+                ${isSkipped ? '啟用' : '略過'}
+              </button>
+            </div>
+
+            <!-- 目標輸入框 -->
+            <div class="space-y-2.5">
+              ${itemsHtml}
+            </div>
+          </div>
+
+          <!-- 底部操作 -->
+          <div class="mt-3 pt-2 border-t border-goldMid/15 flex items-center justify-between">
+            ${canAddSecond ? `
+              <button
+                type="button"
+                data-add-goal="${cat.id}"
+                class="text-xs font-medium text-goldDark hover:text-ink flex items-center gap-1 transition"
+              >
+                <span>＋</span><span>新增第 2 個目標</span>
+              </button>
+            ` : `
+              <span class="text-[11px] text-inkMuted/70">
+                ${isSkipped ? '已略過此類群' : '最多 2 個目標（精簡更易達成）'}
+              </span>
+            `}
+            <span class="text-[10px] text-inkMuted/50">${g.items.filter(x => x.trim()).length} / 2</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function bindNineGridEvents() {
+      // 年度代表字輸入（只保留最後輸入的 1 個字）
+      const wordInput = document.getElementById('wordOfYearInput');
+      if (wordInput) {
+        wordInput.addEventListener('input', e => {
+          const chars = Array.from(e.target.value.trim());
+          const single = chars.length > 0 ? chars[chars.length - 1] : '';
+          state.wordOfYear = single;
+          if (e.target.value !== single) e.target.value = single;
+          saveState();
+          // 更新推薦字按鈕高亮
+          document.querySelectorAll('[data-pick-word]').forEach(btn => {
+            const active = btn.dataset.pickWord === state.wordOfYear;
+            btn.className = `w-7 h-7 rounded-lg text-sm font-serif font-bold transition ${
+              active
+                ? 'bg-goldDark text-white shadow-sm'
+                : 'bg-white/75 text-ink hover:bg-goldLight/40 border border-goldMid/30'
+            }`;
+          });
+        });
+      }
+
+      // 推薦字點選
+      document.querySelectorAll('[data-pick-word]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.wordOfYear = btn.dataset.pickWord;
+          saveState();
+          renderNineGrid();
+        });
+      });
+
+      // 目標文字輸入
+      document.querySelectorAll('textarea[data-cat]').forEach(ta => {
+        ta.addEventListener('input', e => {
+          const catId = e.target.dataset.cat;
+          const idx = Number(e.target.dataset.idx);
+          state.goals[catId].items[idx] = e.target.value;
+          saveState();
+        });
+      });
+
+      // 新增第 2 個目標
+      document.querySelectorAll('[data-add-goal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const catId = btn.dataset.addGoal;
+          if (state.goals[catId].items.length < 2) {
+            state.goals[catId].items.push('');
+            saveState();
+            renderNineGrid();
+          }
+        });
+      });
+
+      // 移除第 2 個目標
+      document.querySelectorAll('[data-remove-goal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const catId = btn.dataset.removeGoal;
+          state.goals[catId].items = [state.goals[catId].items[0] || ''];
+          saveState();
+          renderNineGrid();
+        });
+      });
+
+      // 略過 / 啟用類群
+      document.querySelectorAll('[data-toggle-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const catId = btn.dataset.toggleCat;
+          state.goals[catId].enabled = !state.goals[catId].enabled;
+          saveState();
+          renderNineGrid();
+        });
+      });
+    }
+
+    /*************************************************************************
+     * 5. 渲染步驟引導模式（10 步驟：0 姓名代表字 -> 1..8 類群 -> 9 第一步）
+     *************************************************************************/
+    function renderGuideMode() {
+      const slot = document.getElementById('guideCardSlot');
+      const counter = document.getElementById('guideStepCounter');
+      const dots = document.getElementById('guideDots');
+      const prevBtn = document.getElementById('guidePrevBtn');
+      const nextBtn = document.getElementById('guideNextBtn');
+
+      counter.textContent = `步驟 ${guideStepIndex + 1} / 10`;
+      dots.innerHTML = Array.from({ length: 10 }, (_, i) => `
+        <button
+          type="button"
+          data-goto-step="${i}"
+          class="h-2 rounded-full transition-all ${
+            i === guideStepIndex ? 'w-6 bg-goldLight' : 'w-2 bg-white/25 hover:bg-white/45'
+          }"
+          aria-label="前往步驟 ${i + 1}"
+        ></button>
+      `).join('');
+
+      prevBtn.disabled = guideStepIndex === 0;
+      prevBtn.classList.toggle('opacity-40', guideStepIndex === 0);
+      nextBtn.textContent = guideStepIndex === 9 ? '完成・預覽九宮格 ✦' : '下一步 →';
+
+      if (guideStepIndex === 0) {
+        const chips = INSPIRED_WORDS.map(w => `
+          <button
+            type="button"
+            data-guide-word="${w}"
+            class="w-9 h-9 rounded-xl text-base font-serif font-bold transition ${
+              state.wordOfYear === w
+                ? 'bg-goldDark text-white shadow'
+                : 'bg-white text-ink border border-goldMid/35 hover:bg-goldLight/30'
+            }"
+          >${w}</button>
+        `).join('');
+
+        slot.innerHTML = `
+          <div class="text-center">
+            <div class="inline-flex items-center gap-2 mb-3">
+              <div class="ribbon-icon"></div>
+              <h2 class="font-serif text-2xl font-bold text-ink">先設定你的 2027 代表字</h2>
+            </div>
+            <p class="text-sm text-inkMuted mb-6">用一個字，為明年定下最核心的能量與方向。</p>
+
+            <div class="tian-zi-grid mx-auto w-36 h-36 rounded-xl flex items-center justify-center shadow-inner mb-5">
+              <input
+                id="guideWordInput"
+                type="text"
+                maxlength="2"
+                value="${escapeHtml(state.wordOfYear)}"
+                placeholder="豐"
+                class="w-full h-full bg-transparent text-center font-serif text-7xl font-black text-ink placeholder:text-inkMuted/20 focus:outline-none caret-goldDark"
+              />
+            </div>
+
+            <div class="text-xs text-inkMuted mb-2">或點選以下靈感推薦字：</div>
+            <div class="flex flex-wrap justify-center gap-2">${chips}</div>
+          </div>
+        `;
+
+        const inp = document.getElementById('guideWordInput');
+        inp.addEventListener('input', e => {
+          const chars = Array.from(e.target.value.trim());
+          state.wordOfYear = chars.length > 0 ? chars[chars.length - 1] : '';
+          if (e.target.value !== state.wordOfYear) e.target.value = state.wordOfYear;
+          saveState();
+        });
+        document.querySelectorAll('[data-guide-word]').forEach(b => {
+          b.addEventListener('click', () => {
+            state.wordOfYear = b.dataset.guideWord;
+            saveState();
+            renderGuideMode();
+          });
+        });
+      } else if (guideStepIndex >= 1 && guideStepIndex <= 8) {
+        const cat = CATEGORY_DEFS[guideStepIndex - 1];
+        const g = state.goals[cat.id];
+        const inputsHtml = g.items.map((val, idx) => `
+          <div class="flex items-start gap-2">
+            <span class="mt-2.5 w-6 h-6 rounded-full bg-goldMid/30 text-ink text-xs font-bold flex items-center justify-center shrink-0">${idx + 1}</span>
+            <textarea
+              data-guide-cat="${cat.id}"
+              data-guide-idx="${idx}"
+              rows="2"
+              maxlength="80"
+              ${!g.enabled ? 'disabled' : ''}
+              placeholder="${escapeHtml(idx === 0 ? cat.placeholder : '寫下第 2 個延伸目標...')}"
+              class="w-full bg-white border border-goldMid/35 rounded-xl px-3.5 py-2.5 text-sm sm:text-base text-ink focus:outline-none focus:ring-2 focus:ring-goldMid/60 resize-none"
+            >${escapeHtml(val)}</textarea>
+            ${idx === 1 ? `
+              <button type="button" data-guide-remove="${cat.id}" class="mt-2 w-7 h-7 rounded-full text-inkMuted hover:bg-red-100 hover:text-red-600 transition">✕</button>
+            ` : ''}
+          </div>
+        `).join('');
+
+        slot.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="flex items-center gap-2.5">
+                <div class="ribbon-icon"></div>
+                <h2 class="font-serif text-2xl font-bold text-ink">${escapeHtml(cat.title)}</h2>
+              </div>
+              <button
+                type="button"
+                data-guide-toggle="${cat.id}"
+                class="text-xs font-medium px-3 py-1.5 rounded-full border transition ${
+                  !g.enabled ? 'bg-ink text-cream border-ink' : 'bg-white text-inkMuted border-ink/20 hover:border-goldDark'
+                }"
+              >
+                ${!g.enabled ? '重新啟用此類群' : '略過此類群'}
+              </button>
+            </div>
+            <p class="text-sm text-inkMuted mb-5">
+              建議先寫 1 個最核心的目標，若還有餘力再新增第 2 個（最多 2 個）。
+            </p>
+            <div class="space-y-3 ${!g.enabled ? 'opacity-45 pointer-events-none' : ''}">
+              ${inputsHtml}
+            </div>
+          </div>
+
+          <div class="mt-5 pt-3 border-t border-goldMid/20 flex items-center justify-between">
+            ${g.enabled && g.items.length < 2 ? `
+              <button type="button" data-guide-add="${cat.id}" class="text-sm font-medium text-goldDark hover:text-ink transition">
+                ＋ 新增第 2 個目標
+              </button>
+            ` : `<span class="text-xs text-inkMuted">每個類群最多 2 個目標</span>`}
+            <span class="text-xs text-inkMuted">${g.items.filter(x => x.trim()).length} / 2</span>
+          </div>
+        `;
+
+        document.querySelectorAll('textarea[data-guide-cat]').forEach(ta => {
+          ta.addEventListener('input', e => {
+            state.goals[e.target.dataset.guideCat].items[Number(e.target.dataset.guideIdx)] = e.target.value;
+            saveState();
+          });
+        });
+        const addBtn = slot.querySelector('[data-guide-add]');
+        if (addBtn) {
+          addBtn.addEventListener('click', () => {
+            state.goals[cat.id].items.push('');
+            saveState();
+            renderGuideMode();
+          });
+        }
+        const remBtn = slot.querySelector('[data-guide-remove]');
+        if (remBtn) {
+          remBtn.addEventListener('click', () => {
+            state.goals[cat.id].items = [state.goals[cat.id].items[0] || ''];
+            saveState();
+            renderGuideMode();
+          });
+        }
+        const togBtn = slot.querySelector('[data-guide-toggle]');
+        if (togBtn) {
+          togBtn.addEventListener('click', () => {
+            state.goals[cat.id].enabled = !state.goals[cat.id].enabled;
+            saveState();
+            renderGuideMode();
+          });
+        }
+      } else {
+        slot.innerHTML = `
+          <div>
+            <div class="flex items-center gap-2.5 mb-3">
+              <div class="ribbon-icon"></div>
+              <h2 class="font-serif text-2xl font-bold text-ink">我可以先啟動的第一步</h2>
+            </div>
+            <p class="text-sm text-inkMuted mb-5">
+              偉大的目標來自今天的一個小行動。寫下你現在立刻就能開始的一件事：
+            </p>
+            <textarea
+              id="guideFirstStepInput"
+              rows="4"
+              maxlength="120"
+              placeholder="例如：今天晚上花 15 分鐘整理好理財帳戶，或預約明天的第一次運動..."
+              class="w-full bg-white border border-goldMid/35 rounded-2xl p-4 text-base text-ink focus:outline-none focus:ring-2 focus:ring-goldMid/60 resize-none leading-relaxed"
+            >${escapeHtml(state.firstStep)}</textarea>
+          </div>
+          <div class="mt-4 text-xs text-inkMuted text-center">
+            填完後點擊「完成・預覽九宮格」即可查看完整海報並下載分享！
+          </div>
+        `;
+        const fs = document.getElementById('guideFirstStepInput');
+        fs.addEventListener('input', e => {
+          state.firstStep = e.target.value;
+          document.getElementById('firstStepInput').value = e.target.value;
+          saveState();
+        });
+      }
+
+      // 步驟圓點跳轉
+      document.querySelectorAll('[data-goto-step]').forEach(dot => {
+        dot.addEventListener('click', () => {
+          guideStepIndex = Number(dot.dataset.gotoStep);
+          renderGuideMode();
+        });
+      });
+    }
+
+    /*************************************************************************
+     * 6. 雙模式切換
+     *************************************************************************/
+    function setMode(mode) {
+      currentMode = mode;
+      const gridView = document.getElementById('gridModeView');
+      const guideView = document.getElementById('guideModeView');
+      const btnGrid = document.getElementById('modeGridBtn');
+      const btnGuide = document.getElementById('modeGuideBtn');
+
+      if (mode === 'grid') {
+        gridView.classList.remove('hidden');
+        guideView.classList.add('hidden');
+        btnGrid.className = 'px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 bg-goldLight text-ink shadow';
+        btnGuide.className = 'px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all flex items-center gap-1.5 text-cream/80 hover:text-white';
+        document.getElementById('firstStepInput').value = state.firstStep;
+        renderNineGrid();
+      } else {
+        gridView.classList.add('hidden');
+        guideView.classList.remove('hidden');
+        btnGuide.className = 'px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 bg-goldLight text-ink shadow';
+        btnGrid.className = 'px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all flex items-center gap-1.5 text-cream/80 hover:text-white';
+        renderGuideMode();
+      }
+    }
+
+    /*************************************************************************
+     * 7. 分享連結（#data= + Web Share API + 剪貼簿相容複製）
+     *************************************************************************/
+    function copyTextFallback(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+      } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    async function handleShare() {
+      try {
+        const json = JSON.stringify(state);
+        const encoded = btoa(unescape(encodeURIComponent(json)));
+        const baseUrl = window.location.href.split('#')[0];
+        const shareUrl = `${baseUrl}#data=${encoded}`;
+        const shareTitle = `${state.dreamerName ? state.dreamerName + '的 ' : ''}2027 年度目標設定`;
+        const shareText = `我的 2027 年度代表字是「${state.wordOfYear || '豐'}」，一起來寫下明年的目標藍圖！`;
+
+        if (navigator.share) {
+          try {
+            await navigator.share({ title: shareTitle, text: shareText, url: shareUrl });
+            showToast('已完成分享', '🔗');
+            return;
+          } catch (err) {
+            // 使用者取消分享時不報錯
+            if (err && err.name === 'AbortError') return;
+          }
+        }
+
+        copyTextFallback(shareUrl);
+        showToast('分享連結已複製到剪貼簿！', '🔗');
+      } catch (err) {
+        console.error(err);
+        showToast('產生連結時發生錯誤，請稍後再試', '⚠');
+      }
+    }
+
+    /*************************************************************************
+     * 8. 原生 HTML5 Canvas 繪製 1080×1920 高解析度 PNG 海報
+     *************************************************************************/
+    function roundRectPath(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    // 繪製金色書籤絲帶
+    function drawRibbon(ctx, x, y, w, h) {
+      const grad = ctx.createLinearGradient(x, y, x, y + h);
+      grad.addColorStop(0, '#F6D365');
+      grad.addColorStop(0.65, '#D9A438');
+      grad.addColorStop(1, '#A67518');
+      ctx.save();
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.moveTo(x, y);
+      ctx.lineTo(x + w, y);
+      ctx.lineTo(x + w, y + h);
+      ctx.lineTo(x + w / 2, y + h * 0.78);
+      ctx.lineTo(x, y + h);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // 中英文混合自動換行繪製
+    function drawWrappedText(ctx, text, x, y, maxWidth, lineHeight, maxLines = 4) {
+      const chars = Array.from(text);
+      let line = '';
+      let lineCount = 0;
+      let curY = y;
+
+      for (let i = 0; i < chars.length; i++) {
+        const testLine = line + chars[i];
+        const width = ctx.measureText(testLine).width;
+        if (width > maxWidth && line.length > 0) {
+          lineCount++;
+          if (lineCount >= maxLines) {
+            ctx.fillText(line.slice(0, -1) + '…', x, curY);
+            return curY + lineHeight;
+          }
+          ctx.fillText(line, x, curY);
+          line = chars[i];
+          curY += lineHeight;
+        } else {
+          line = testLine;
+        }
+      }
+      if (line.length > 0) {
+        ctx.fillText(line, x, curY);
+        curY += lineHeight;
+      }
+      return curY;
+    }
+
+    // 繪製幻彩蝴蝶（黑金星空款）
+    function drawPosterButterfly(ctx, cx, cy, scale = 1) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.scale(scale, scale);
+
+      // 外暈
+      const glow = ctx.createRadialGradient(0, 0, 8, 0, 0, 95);
+      glow.addColorStop(0, 'rgba(246, 211, 101, 0.35)');
+      glow.addColorStop(0.5, 'rgba(168, 85, 247, 0.22)');
+      glow.addColorStop(1, 'rgba(0, 0, 0, 0)');
+      ctx.fillStyle = glow;
+      ctx.beginPath();
+      ctx.arc(0, 0, 95, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 左上翼
+      const g1 = ctx.createLinearGradient(-85, -60, 0, 0);
+      g1.addColorStop(0, '#38BDF8');
+      g1.addColorStop(0.5, '#A855F7');
+      g1.addColorStop(1, '#F6D365');
+      ctx.fillStyle = g1;
+      ctx.strokeStyle = '#FFF3B0';
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      ctx.moveTo(-2, 0);
+      ctx.bezierCurveTo(-28, -55, -78, -75, -88, -42);
+      ctx.bezierCurveTo(-94, -22, -66, 2, -2, 4);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      // 右上翼
+      const g2 = ctx.createLinearGradient(85, -60, 0, 0);
+      g2.addColorStop(0, '#34D399');
+      g2.addColorStop(0.5, '#EC4899');
+      g2.addColorStop(1, '#FDE047');
+      ctx.fillStyle = g2;
+      ctx.beginPath();
+      ctx.moveTo(2, 0);
+      ctx.bezierCurveTo(28, -55, 78, -75, 88, -42);
+      ctx.bezierCurveTo(94, -22, 66, 2, 2, 4);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      // 左下翼
+      const g3 = ctx.createLinearGradient(-60, 10, 0, 55);
+      g3.addColorStop(0, '#60A5FA');
+      g3.addColorStop(0.6, '#C084FC');
+      g3.addColorStop(1, '#FBBF24');
+      ctx.fillStyle = g3;
+      ctx.beginPath();
+      ctx.moveTo(-3, 5);
+      ctx.bezierCurveTo(-40, 10, -72, 33, -58, 57);
+      ctx.bezierCurveTo(-44, 79, -12, 53, -2, 13);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      // 右下翼
+      const g4 = ctx.createLinearGradient(60, 10, 0, 55);
+      g4.addColorStop(0, '#2DD4BF');
+      g4.addColorStop(0.6, '#F472B6');
+      g4.addColorStop(1, '#F59E0B');
+      ctx.fillStyle = g4;
+      ctx.beginPath();
+      ctx.moveTo(3, 5);
+      ctx.bezierCurveTo(40, 10, 72, 33, 58, 57);
+      ctx.bezierCurveTo(44, 79, 12, 53, 2, 13);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+
+      // 身體與觸角
+      ctx.strokeStyle = '#F6D365';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(-2, -23);
+      ctx.quadraticCurveTo(-12, -38, -18, -36);
+      ctx.moveTo(2, -23);
+      ctx.quadraticCurveTo(12, -38, 18, -36);
+      ctx.stroke();
+
+      ctx.fillStyle = '#FFF3B0';
+      ctx.beginPath();
+      ctx.ellipse(0, 3, 4.5, 22, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.restore();
+    }
+
+    // 繪製喜氣金色祥雲、燈籠與煙火星芒（新年紅金款）
+    function drawPosterRedGoldDecor(ctx, cx, cy, scale = 1) {
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.scale(scale, scale);
+
+      // 金色光暈
+      const glow = ctx.createRadialGradient(0, 0, 10, 0, 0, 105);
+      glow.addColorStop(0, 'rgba(254, 240, 138, 0.42)');
+      glow.addColorStop(0.55, 'rgba(245, 158, 11, 0.18)');
+      glow.addColorStop(1, 'rgba(0, 0, 0, 0)');
+      ctx.fillStyle = glow;
+      ctx.beginPath();
+      ctx.arc(0, 0, 105, 0, Math.PI * 2);
+      ctx.fill();
+
+      // 燈籠吊繩與金蓋
+      ctx.strokeStyle = '#FDE047';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(0, -82);
+      ctx.lineTo(0, -56);
+      ctx.stroke();
+
+      ctx.fillStyle = '#F59E0B';
+      roundRectPath(ctx, -22, -58, 44, 10, 4);
+      ctx.fill();
+
+      // 燈籠本體
+      const lGrad = ctx.createLinearGradient(-46, -46, 46, 38);
+      lGrad.addColorStop(0, '#EF4444');
+      lGrad.addColorStop(0.6, '#B91C1C');
+      lGrad.addColorStop(1, '#7F1D1D');
+      ctx.fillStyle = lGrad;
+      ctx.strokeStyle = '#FDE047';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.ellipse(0, -4, 48, 44, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // 燈籠骨架線
+      ctx.strokeStyle = 'rgba(253, 224, 71, 0.65)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.ellipse(0, -4, 26, 43, 0, 0, Math.PI * 2);
+      ctx.stroke();
+
+      // 福字
+      ctx.fillStyle = '#FEF08A';
+      ctx.font = '900 38px "Noto Serif TC", serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('福', 0, -2);
+      ctx.textBaseline = 'alphabetic';
+
+      // 下蓋與流蘇
+      ctx.fillStyle = '#F59E0B';
+      roundRectPath(ctx, -20, 38, 40, 8, 4);
+      ctx.fill();
+      ctx.strokeStyle = '#FDE047';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(0, 46); ctx.lineTo(0, 74);
+      ctx.moveTo(-8, 46); ctx.lineTo(-13, 68);
+      ctx.moveTo(8, 46); ctx.lineTo(13, 68);
+      ctx.stroke();
+
+      // 左側金色祥雲
+      ctx.fillStyle = 'rgba(253, 224, 71, 0.88)';
+      ctx.beginPath();
+      ctx.moveTo(-76, 44);
+      ctx.bezierCurveTo(-76, 34, -62, 32, -58, 40);
+      ctx.bezierCurveTo(-52, 28, -32, 30, -30, 42);
+      ctx.bezierCurveTo(-20, 42, -18, 54, -30, 54);
+      ctx.lineTo(-70, 54);
+      ctx.bezierCurveTo(-80, 54, -80, 44, -76, 44);
+      ctx.fill();
+
+      ctx.restore();
+    }
+
+    async function generatePosterDataUrl() {
+      // 確保字體已載入
+      if (document.fonts && document.fonts.ready) {
+        try { await document.fonts.ready; } catch (e) {}
+      }
+
+      const canvas = document.getElementById('posterCanvas');
+      const ctx = canvas.getContext('2d');
+      const W = 1080;
+      const H = 1920;
+      const isRed = state.theme === 'redgold';
+
+      // 1. 背景（黑金星空 / 新年紅金）
+      if (isRed) {
+        const bgGrad = ctx.createLinearGradient(0, 0, 0, H);
+        bgGrad.addColorStop(0, '#9B111E');
+        bgGrad.addColorStop(0.45, '#720911');
+        bgGrad.addColorStop(1, '#4A0507');
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, W, H);
+
+        const topGlow = ctx.createRadialGradient(540, 120, 30, 540, 120, 620);
+        topGlow.addColorStop(0, 'rgba(253, 224, 71, 0.32)');
+        topGlow.addColorStop(1, 'rgba(155, 17, 30, 0)');
+        ctx.fillStyle = topGlow;
+        ctx.fillRect(0, 0, W, H);
+
+        // 喜氣煙火放射光芒點綴
+        const bursts = [
+          { x: 160, y: 120, r: 90 },
+          { x: 930, y: 310, r: 75 },
+          { x: 140, y: 1790, r: 85 },
+          { x: 940, y: 1790, r: 95 }
+        ];
+        bursts.forEach(b => {
+          ctx.save();
+          ctx.strokeStyle = 'rgba(254, 240, 138, 0.25)';
+          ctx.lineWidth = 2;
+          for (let a = 0; a < 12; a++) {
+            const ang = (Math.PI * 2 / 12) * a;
+            ctx.beginPath();
+            ctx.moveTo(b.x + Math.cos(ang) * (b.r * 0.25), b.y + Math.sin(ang) * (b.r * 0.25));
+            ctx.lineTo(b.x + Math.cos(ang) * b.r, b.y + Math.sin(ang) * b.r);
+            ctx.stroke();
+          }
+          ctx.restore();
+        });
+      } else {
+        ctx.fillStyle = '#080604';
+        ctx.fillRect(0, 0, W, H);
+
+        const topGlow = ctx.createRadialGradient(220, 140, 20, 220, 140, 520);
+        topGlow.addColorStop(0, 'rgba(246, 211, 101, 0.25)');
+        topGlow.addColorStop(1, 'rgba(8, 6, 4, 0)');
+        ctx.fillStyle = topGlow;
+        ctx.fillRect(0, 0, W, H);
+
+        const botGlow = ctx.createRadialGradient(540, 1860, 40, 540, 1860, 580);
+        botGlow.addColorStop(0, 'rgba(198, 146, 43, 0.24)');
+        botGlow.addColorStop(1, 'rgba(8, 6, 4, 0)');
+        ctx.fillStyle = botGlow;
+        ctx.fillRect(0, 0, W, H);
+      }
+
+      // 星塵 / 金粉點綴
+      for (let i = 0; i < 85; i++) {
+        const sx = (i * 197 + 43) % W;
+        const sy = (i * 313 + 71) % H;
+        const sr = (i % 3 === 0) ? 2.4 : 1.3;
+        ctx.fillStyle = isRed
+          ? (i % 2 === 0 ? 'rgba(254, 240, 138, 0.55)' : 'rgba(251, 191, 36, 0.35)')
+          : (i % 2 === 0 ? 'rgba(246, 211, 101, 0.45)' : 'rgba(255, 255, 255, 0.28)');
+        ctx.beginPath();
+        ctx.arc(sx, sy, sr, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // 金色流光弧線
+      const lineGrad = ctx.createLinearGradient(0, 0, W, 0);
+      lineGrad.addColorStop(0, 'rgba(246,211,101,0)');
+      lineGrad.addColorStop(0.5, isRed ? 'rgba(254,240,138,0.9)' : 'rgba(246,211,101,0.75)');
+      lineGrad.addColorStop(1, 'rgba(246,211,101,0)');
+      ctx.strokeStyle = lineGrad;
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(0, 290);
+      ctx.bezierCurveTo(320, 240, 620, 340, 1080, 210);
+      ctx.stroke();
+
+      // 2. 主視覺裝飾（黑金蝴蝶 / 紅金燈籠祥雲）
+      if (isRed) {
+        drawPosterRedGoldDecor(ctx, 915, 180, 1.05);
+      } else {
+        drawPosterButterfly(ctx, 905, 175, 1.15);
+      }
+
+      // 3. 標題：2027 設立目標
+      const goldTextGrad = ctx.createLinearGradient(80, 80, 420, 250);
+      if (isRed) {
+        goldTextGrad.addColorStop(0, '#FFFBE0');
+        goldTextGrad.addColorStop(0.5, '#FDE047');
+        goldTextGrad.addColorStop(1, '#F59E0B');
+      } else {
+        goldTextGrad.addColorStop(0, '#FFF3B0');
+        goldTextGrad.addColorStop(0.5, '#F6D365');
+        goldTextGrad.addColorStop(1, '#C6922B');
+      }
+
+      ctx.fillStyle = goldTextGrad;
+      ctx.font = '900 172px "Noto Serif TC", serif';
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillText('2027', 58, 228);
+
+      ctx.font = '700 66px "Noto Serif TC", serif';
+      ctx.fillText('設立目標', 492, 168);
+
+      // 夢想家姓名
+      ctx.fillStyle = '#FCF6E8';
+      ctx.font = '500 36px "Noto Sans TC", sans-serif';
+      ctx.fillText('夢想家：', 494, 232);
+
+      // 姓名米白底條
+      roundRectPath(ctx, 642, 193, 210, 52, 12);
+      ctx.fillStyle = '#FCF6E8';
+      ctx.fill();
+      ctx.fillStyle = '#2B1F12';
+      ctx.font = '700 30px "Noto Sans TC", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(state.dreamerName || '夢想家', 747, 230);
+
+      // 副標題
+      ctx.strokeStyle = 'rgba(246, 211, 101, 0.7)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(110, 326); ctx.lineTo(255, 326);
+      ctx.moveTo(825, 326); ctx.lineTo(970, 326);
+      ctx.stroke();
+
+      ctx.fillStyle = '#F6D365';
+      ctx.font = '700 32px "Noto Sans TC", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('✦  瞬間啟動・天賦財富力  ✦', W / 2, 338);
+
+      // 4. 3×3 米白圓角卡片
+      const gridX = 52;
+      const gridY = 395;
+      const gap = 24;
+      const cardW = (W - gridX * 2 - gap * 2) / 3; // ~309
+      const cardH = 360;
+
+      for (let i = 0; i < 9; i++) {
+        const col = i % 3;
+        const row = Math.floor(i / 3);
+        const cx = gridX + col * (cardW + gap);
+        const cy = gridY + row * (cardH + gap);
+
+        // 卡片陰影與米白漸層
+        ctx.save();
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.45)';
+        ctx.shadowBlur = 18;
+        ctx.shadowOffsetY = 8;
+        const cGrad = ctx.createLinearGradient(cx, cy, cx, cy + cardH);
+        cGrad.addColorStop(0, '#FFFBF2');
+        cGrad.addColorStop(1, '#F5EBD6');
+        roundRectPath(ctx, cx, cy, cardW, cardH, 26);
+        ctx.fillStyle = cGrad;
+        ctx.fill();
+        ctx.restore();
+
+        // 書籤圖示（黑金用金色書籤，新年紅金用正紅書籤）
+        if (isRed) {
+          const rGrad = ctx.createLinearGradient(cx + 22, cy, cx + 22, cy + 38);
+          rGrad.addColorStop(0, '#EF4444');
+          rGrad.addColorStop(0.65, '#B91C1C');
+          rGrad.addColorStop(1, '#7F1D1D');
+          ctx.save();
+          ctx.fillStyle = rGrad;
+          ctx.beginPath();
+          ctx.moveTo(cx + 22, cy);
+          ctx.lineTo(cx + 46, cy);
+          ctx.lineTo(cx + 46, cy + 38);
+          ctx.lineTo(cx + 34, cy + 38 * 0.78);
+          ctx.lineTo(cx + 22, cy + 38);
+          ctx.closePath();
+          ctx.fill();
+          ctx.restore();
+        } else {
+          drawRibbon(ctx, cx + 22, cy, 24, 38);
+        }
+
+        if (i === 4) {
+          // 中央：年度代表字
+          ctx.fillStyle = '#2B1F12';
+          ctx.font = '700 31px "Noto Serif TC", serif';
+          ctx.textAlign = 'center';
+          ctx.fillText('年度代表字', cx + cardW / 2, cy + 62);
+
+          const boxSize = 186;
+          const bx = cx + (cardW - boxSize) / 2;
+          const by = cy + 108;
+
+          ctx.fillStyle = 'rgba(255, 255, 255, 0.7)';
+          ctx.fillRect(bx, by, boxSize, boxSize);
+
+          ctx.strokeStyle = 'rgba(198, 146, 43, 0.45)';
+          ctx.lineWidth = 1.5;
+          for (let k = 1; k <= 2; k++) {
+            const offset = (boxSize / 3) * k;
+            ctx.beginPath();
+            ctx.moveTo(bx + offset, by); ctx.lineTo(bx + offset, by + boxSize);
+            ctx.moveTo(bx, by + offset); ctx.lineTo(bx + boxSize, by + offset);
+            ctx.stroke();
+          }
+
+          ctx.save();
+          ctx.setLineDash([7, 5]);
+          ctx.strokeStyle = '#C6922B';
+          ctx.lineWidth = 2.5;
+          ctx.strokeRect(bx, by, boxSize, boxSize);
+          ctx.restore();
+
+          if (state.wordOfYear) {
+            ctx.fillStyle = '#2B1F12';
+            ctx.font = '900 132px "Noto Serif TC", serif';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(state.wordOfYear, bx + boxSize / 2, by + boxSize / 2 + 4);
+            ctx.textBaseline = 'alphabetic';
+          }
+        } else {
+          const catIndex = i < 4 ? i : i - 1;
+          const cat = CATEGORY_DEFS[catIndex];
+          const g = state.goals[cat.id];
+
+          ctx.fillStyle = g.enabled ? '#2B1F12' : '#9B8A74';
+          ctx.font = '700 30px "Noto Serif TC", serif';
+          ctx.textAlign = 'left';
+          ctx.fillText(cat.title, cx + 62, cy + 54);
+
+          if (!g.enabled) {
+            ctx.fillStyle = '#A89782';
+            ctx.font = '500 22px "Noto Sans TC", sans-serif';
+            ctx.textAlign = 'center';
+            ctx.fillText('— 今年先留白沉澱 —', cx + cardW / 2, cy + cardH / 2 + 16);
+          } else {
+            const filled = g.items.map(s => s.trim()).filter(Boolean);
+            let curY = cy + 108;
+            ctx.textAlign = 'left';
+            ctx.font = '500 23px "Noto Sans TC", sans-serif';
+            ctx.fillStyle = '#3B2C1A';
+
+            if (filled.length === 0) {
+              ctx.fillStyle = 'rgba(110, 90, 66, 0.35)';
+              ctx.fillText('（尚未填寫目標）', cx + 26, curY);
+            } else {
+              filled.forEach((item, idx) => {
+                const prefix = filled.length > 1 ? `${idx + 1}. ` : '• ';
+                curY = drawWrappedText(ctx, prefix + item, cx + 24, curY, cardW - 48, 34, filled.length > 1 ? 3 : 5);
+                curY += 16;
+              });
+            }
+          }
+        }
+      }
+
+      // 5. 底部橫幅：我可以先啟動的第一步
+      const bannerY = gridY + 3 * cardH + 2 * gap + 34;
+      const bannerH = 200;
+      const bannerW = W - gridX * 2;
+      ctx.save();
+      ctx.shadowColor = 'rgba(0, 0, 0, 0.4)';
+      ctx.shadowBlur = 18;
+      ctx.shadowOffsetY = 8;
+      const bGrad = ctx.createLinearGradient(gridX, bannerY, gridX, bannerY + bannerH);
+      bGrad.addColorStop(0, '#FFFBF2');
+      bGrad.addColorStop(1, '#F5EBD6');
+      roundRectPath(ctx, gridX, bannerY, bannerW, bannerH, 26);
+      ctx.fillStyle = bGrad;
+      ctx.fill();
+      ctx.restore();
+
+      drawRibbon(ctx, gridX + 26, bannerY, 26, 42);
+
+      ctx.fillStyle = '#2B1F12';
+      ctx.font = '700 34px "Noto Serif TC", serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('我可以先啟動的第一步：', W / 2, bannerY + 62);
+
+      ctx.strokeStyle = 'rgba(43, 31, 18, 0.35)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(gridX + 64, bannerY + 150);
+      ctx.lineTo(gridX + bannerW - 64, bannerY + 150);
+      ctx.stroke();
+
+      if (state.firstStep.trim()) {
+        ctx.fillStyle = '#3B2C1A';
+        ctx.font = '500 28px "Noto Sans TC", sans-serif';
+        ctx.textAlign = 'center';
+        const text = state.firstStep.trim();
+        ctx.fillText(text.length > 34 ? text.slice(0, 33) + '…' : text, W / 2, bannerY + 132);
+      }
+
+      // 6. 頁尾品牌字樣
+      const footY = 1815;
+      ctx.strokeStyle = 'rgba(246, 211, 101, 0.75)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(140, footY - 12); ctx.lineTo(310, footY - 12);
+      ctx.moveTo(770, footY - 12); ctx.lineTo(940, footY - 12);
+      ctx.stroke();
+
+      ctx.fillStyle = '#FCF6E8';
+      ctx.font = '700 44px "Noto Serif TC", serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('輕易豐盛學苑', W / 2, footY);
+
+      ctx.fillStyle = 'rgba(252, 246, 232, 0.75)';
+      ctx.font = '500 20px "Noto Sans TC", sans-serif';
+      ctx.fillText('EASY RICH ACADEMY', W / 2, footY + 34);
+
+      return canvas.toDataURL('image/png');
+    }
+
+    async function handleDownload() {
+      // 這個函式現在改為「確認生成並平滑捲動到下方成品預覽區」
+      await generateAndScrollToPoster(true);
+    }
+
+    // 繪製海報、顯示於頁面最下方並自動平滑捲動至該區塊
+    async function generateAndScrollToPoster(shouldScroll = true) {
+      showToast('正在繪製高畫質 2027 海報...', '⏳');
+      try {
+        const dataUrl = await generatePosterDataUrl();
+        const safeName = (state.dreamerName || '夢想家').trim().replace(/[\\/:*?"<>|]/g, '');
+        const themeLabel = state.theme === 'redgold' ? '新年紅金' : '黑金星空';
+        const fileName = `2027-年度目標-${safeName}-${themeLabel}.png`;
+
+        // 顯示頁面最下方的成品預覽區
+        const resultSection = document.getElementById('posterResultSection');
+        const resultImg = document.getElementById('resultPosterImg');
+        const dlTop = document.getElementById('resultDownloadLinkTop');
+        const dlBottom = document.getElementById('resultDownloadLinkBottom');
+        const staleBanner = document.getElementById('staleBanner');
+
+        if (resultImg) resultImg.src = dataUrl;
+        if (dlTop) {
+          dlTop.href = dataUrl;
+          dlTop.download = fileName;
+        }
+        if (dlBottom) {
+          dlBottom.href = dataUrl;
+          dlBottom.download = fileName;
+        }
+
+        if (resultSection) resultSection.classList.remove('hidden');
+        if (staleBanner) staleBanner.classList.add('hidden');
+
+        hasGeneratedPoster = true;
+        isPosterDirty = false;
+
+        if (shouldScroll && resultSection) {
+          setTimeout(() => {
+            resultSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }, 80);
+        }
+
+        showToast('已生成 2027 年度目標海報！', '✨');
+      } catch (err) {
+        console.error('Poster generation failed:', err);
+        showToast('繪製海報時發生錯誤，請再試一次', '⚠');
+      }
+    }
+
+    // 套用配色主題並同步 UI 按鈕狀態
+    function applyTheme(theme, notify = false) {
+      state.theme = theme === 'redgold' ? 'redgold' : 'darkgold';
+      document.body.setAttribute('data-theme', state.theme);
+
+      const darkBtn = document.getElementById('themeDarkGoldBtn');
+      const redBtn = document.getElementById('themeRedGoldBtn');
+      if (state.theme === 'redgold') {
+        redBtn.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition-all flex items-center gap-1 whitespace-nowrap bg-gradient-to-r from-yellow-200 to-amber-400 text-red-950 shadow';
+        darkBtn.className = 'px-2.5 py-1 rounded-full text-xs font-medium transition-all flex items-center gap-1 whitespace-nowrap text-cream/80 hover:text-white';
+      } else {
+        darkBtn.className = 'px-2.5 py-1 rounded-full text-xs font-bold transition-all flex items-center gap-1 whitespace-nowrap bg-goldLight text-ink shadow';
+        redBtn.className = 'px-2.5 py-1 rounded-full text-xs font-medium transition-all flex items-center gap-1 whitespace-nowrap text-cream/80 hover:text-white';
+      }
+
+      if (notify) {
+        saveState();
+        const label = state.theme === 'redgold' ? '新年紅金' : '黑金星空';
+        showToast(`已切換為${label}配色`, state.theme === 'redgold' ? '🧧' : '🌙');
+        if (hasGeneratedPoster) {
+          generateAndScrollToPoster(false);
+        }
+      }
+    }
+
+    // 返回上方編輯區
+    function scrollBackToEdit() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /*************************************************************************
+     * 9. 初始化事件綁定
+     *************************************************************************/
+    function init() {
+      loadInitialState();
+      applyTheme(state.theme, false);
+
+      // 配色切換按鈕
+      document.getElementById('themeDarkGoldBtn').addEventListener('click', () => applyTheme('darkgold', true));
+      document.getElementById('themeRedGoldBtn').addEventListener('click', () => applyTheme('redgold', true));
+
+      // 載入範例按鈕
+      document.getElementById('loadExampleBtn').addEventListener('click', () => {
+        state = createExampleState();
+        document.getElementById('dreamerNameInput').value = state.dreamerName;
+        document.getElementById('firstStepInput').value = state.firstStep;
+        saveState();
+        setMode(currentMode);
+        showToast('已載入示範目標範例', '✦');
+      });
+
+      // 夢想家姓名輸入
+      const dreamerInput = document.getElementById('dreamerNameInput');
+      if (dreamerInput) {
+        dreamerInput.value = state.dreamerName;
+        dreamerInput.addEventListener('input', e => {
+          state.dreamerName = e.target.value;
+          saveState();
+        });
+      }
+
+      // 第一步輸入（九宮格模式）
+      const firstStepInput = document.getElementById('firstStepInput');
+      if (firstStepInput) {
+        firstStepInput.value = state.firstStep;
+        firstStepInput.addEventListener('input', e => {
+          state.firstStep = e.target.value;
+          saveState();
+        });
+      }
+
+      // 模式切換按鈕
+      document.getElementById('modeGridBtn').addEventListener('click', () => setMode('grid'));
+      document.getElementById('modeGuideBtn').addEventListener('click', () => setMode('guide'));
+
+      // 步驟引導上一步 / 下一步
+      document.getElementById('guidePrevBtn').addEventListener('click', () => {
+        if (guideStepIndex > 0) {
+          guideStepIndex--;
+          renderGuideMode();
+        }
+      });
+      document.getElementById('guideNextBtn').addEventListener('click', () => {
+        if (guideStepIndex < 9) {
+          guideStepIndex++;
+          renderGuideMode();
+        } else {
+          // 引導模式最後一步直接切換回九宮格並生成海報捲動到最下方
+          setMode('grid');
+          generateAndScrollToPoster(true);
+        }
+      });
+
+      // 分享與確認生成按鈕
+      document.getElementById('shareBtn').addEventListener('click', handleShare);
+      document.getElementById('topGenerateBtn').addEventListener('click', () => generateAndScrollToPoster(true));
+      document.getElementById('confirmGenerateBtn').addEventListener('click', () => generateAndScrollToPoster(true));
+      document.getElementById('refreshPosterBtn').addEventListener('click', () => generateAndScrollToPoster(false));
+
+      // 下方預覽區按鈕
+      document.getElementById('resultShareBtnTop').addEventListener('click', handleShare);
+      document.getElementById('resultShareBtnBottom').addEventListener('click', handleShare);
+      document.getElementById('backToEditBtnTop').addEventListener('click', scrollBackToEdit);
+      document.getElementById('backToEditBtnBottom').addEventListener('click', scrollBackToEdit);
+
+      // 關閉分享橫幅
+      document.getElementById('dismissSharedBanner').addEventListener('click', () => {
+        document.getElementById('sharedBanner').classList.add('hidden');
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+        saveState();
+        showToast('已切換為您的個人草稿', '✦');
+      });
+
+      // 重設確認視窗
+      const resetModal = document.getElementById('resetModal');
+      document.getElementById('resetBtn').addEventListener('click', () => {
+        resetModal.classList.remove('hidden');
+        resetModal.classList.add('flex');
+      });
+      document.getElementById('cancelResetBtn').addEventListener('click', () => {
+        resetModal.classList.add('hidden');
+        resetModal.classList.remove('flex');
+      });
+      document.getElementById('confirmResetBtn').addEventListener('click', () => {
+        state = createDefaultState();
+        try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+        document.getElementById('dreamerNameInput').value = '';
+        document.getElementById('firstStepInput').value = '';
+        guideStepIndex = 0;
+        hasGeneratedPoster = false;
+        isPosterDirty = false;
+        document.getElementById('posterResultSection').classList.add('hidden');
+        document.getElementById('staleBanner').classList.add('hidden');
+        resetModal.classList.add('hidden');
+        resetModal.classList.remove('flex');
+        updateProgressUI();
+        setMode(currentMode);
+        showToast('已清空所有內容', '✦');
+      });
+
+      // 關閉預覽視窗
+      const exportModal = document.getElementById('exportModal');
+      const closeExport = () => {
+        exportModal.classList.add('hidden');
+        exportModal.classList.remove('flex');
+      };
+      document.getElementById('closeExportModal').addEventListener('click', closeExport);
+      document.getElementById('closeExportModalBtn').addEventListener('click', closeExport);
+
+      // 啟動預設視圖（桌面預設九宮格、手機亦可自由切換）
+      updateProgressUI();
+      setMode('grid');
+
+      // 若透過分享連結開啟，自動生成下方成品海報方便檢視
+      if ((window.location.hash || '').startsWith('#data=')) {
+        generateAndScrollToPoster(false);
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>
